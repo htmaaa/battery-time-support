@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Battery Time support</title>
+  <style>
+    :root { color-scheme: light dark; font: 17px/1.55 system-ui; }
+    body { margin: 0; }
+    main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.4rem; }
+    h1 { font-size: 2rem; line-height: 1.15; }
+    h2 { margin: 1.5rem 0 .3rem; font-size: 1.12rem; }
+    p { margin: .3rem 0 .85rem; }
+    a { color: LinkText; }
+    code { overflow-wrap: anywhere; font-size: .87em; }
+    li { margin-block: .35rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Battery Time support</h1>
+  <p>For questions, bug reports and feature requests, visit <a href="https://github.com/htmaaa/battery-time-support/issues">Battery Time on GitHub Issues</a>. Issues are public. For private questions, email <a href="mailto:BatteryTime@ProManage.pro">BatteryTime@ProManage.pro</a>.</p>
+  <p>When reporting a battery reading, include your Mac model, macOS version and whether the power adapter was connected. Keep serial numbers and personal details out of public issues.</p>
+  <h2>Reading the estimate</h2>
+  <p>On a Mac with a built-in battery, the window shows time left while discharging or time to full while charging. The analog timer has a short hour hand and a long minute hand. Power in watts is the current rate of energy use. Stored energy in a large desktop widget is shown in watt-hours.</p>
+  <h2>When a reading is unavailable</h2>
+  <p>After waking your Mac or changing power sources, the estimate can take time to settle. Choose <strong>Refresh Now</strong> to check again. When macOS pauses charging, the app reports that state. Power readings depend on the measurements your Mac exposes. A desktop Mac without an internal battery shows its battery status as unavailable or absent.</p>
+  <h2>Menu bar, login and widgets</h2>
+  <p>Open Battery Time and select <strong>Menu Bar</strong> to choose the timer, digital time, percentage, power and warning threshold. <strong>General</strong> contains the refresh interval, number format and Start at login. Use <strong>Hide</strong> to dismiss settings. Click the menu bar item or open Battery Time from Applications to return.</p>
+  <p>Open Control Center, choose <strong>Edit Controls</strong> and search for Battery Time. To add a desktop widget, Control-click the desktop, choose <strong>Edit Widgets</strong> and search for Battery Time. macOS schedules Control Center and widget updates separately from the app’s menu bar refresh interval.</p>
+  <h2 id="remove-data">Remove saved readings and settings</h2>
+  <p>To reset all local data, turn off Start at login, remove Battery Time’s widgets and controls, and quit the app. In Finder, choose <strong>Go → Go to Folder</strong>. For each location below, move the Battery Time folder to the Trash if it exists. This removes saved readings and choices for this app on this Mac.</p>
+  <ul>
+    <li><code>~/Library/Containers/pro.promanage.batterytime</code></li>
+    <li><code>~/Library/Containers/pro.promanage.batterytime.controls</code></li>
+    <li><code>~/Library/Group Containers/V845XPT23P.pro.promanage.batterytime.shared</code></li>
+  </ul>
+  <p><a href="privacy.html">Battery Time privacy policy</a></p>
+</main>
+</body>
+</html>
