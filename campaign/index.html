@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta name="description" content="Two Macs at 28%. One train outlet. Pick a seat and see what Battery Time’s menu bar estimates reveal.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Two Macs. One outlet. · Battery Time">
+  <meta property="og:description" content="Both batteries say 28%. There are 90 minutes left on the train. Who gets the outlet?">
+  <meta property="og:url" content="https://htmaaa.github.io/battery-time-support/campaign/">
+  <meta property="og:image" content="https://htmaaa.github.io/battery-time-support/campaign/media/spot-cover.jpg">
+  <meta property="og:image:alt" content="Two Macs. One outlet. Two charging cables reach for the same socket.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://htmaaa.github.io/battery-time-support/campaign/">
+  <link rel="icon" href="media/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="campaign.js" defer></script>
+  <title>Two Macs. One outlet. · Battery Time</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to campaign</a>
+  <header class="mast wrap">
+    <a class="brand" href="./"><img src="media/icon.png" width="36" height="36" alt="">Battery Time</a>
+    <nav aria-label="Main"><a href="#films">Films</a><a href="../">Support</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="lead">
+        <h1 id="headline">Two Macs.<br><em>One outlet.</em></h1>
+        <p>Both batteries say <strong>28%.</strong><br>There are <strong>90 minutes</strong> left on the train.</p>
+      </div>
+      <div class="game">
+        <div id="question">
+          <h2>Who gets the outlet?</h2>
+          <div class="choices" role="group" aria-label="Choose which Mac to plug in" hidden>
+            <button type="button" data-seat="window">Window seat</button>
+            <button type="button" data-seat="aisle">Aisle seat</button>
+          </div>
+          <noscript><p>The window seat needs it. Its Mac has 1 hour 1 minute left. The aisle seat has 2 hours 15 minutes.</p></noscript>
+        </div>
+        <div class="result" id="result" hidden>
+          <h2 id="answer" tabindex="-1" aria-describedby="feedback"></h2>
+          <p id="feedback"></p>
+          <div class="readings">
+            <figure><figcaption>Window seat</figcaption><img src="media/window-menu.png" width="222" height="60" alt="1 hour 1 minute remaining, 28 percent"></figure>
+            <figure><figcaption>Aisle seat</figcaption><img src="media/aisle-menu.png" width="238" height="60" alt="2 hours 15 minutes remaining, 28 percent"></figure>
+          </div>
+          <p class="fine">Illustrative readings. Runtime changes with workload.</p>
+          <div class="result-actions">
+            <button type="button" class="share" id="copy-challenge">Copy challenge link</button>
+            <button type="button" class="replay" id="replay">Choose again</button>
+          </div>
+          <p class="fine" id="share-status" role="status"></p>
+          <input type="url" id="share-address" aria-label="Campaign link to copy" readonly hidden>
+        </div>
+      </div>
+      <div class="hero-art"><img src="media/outlet.webp" width="1254" height="1254" alt="A cobalt cable and an ivory cable reach for one USB-C outlet on a yellow surface." fetchpriority="high"></div>
+    </section>
+    <section class="feature" aria-labelledby="time-title">
+      <div class="feature-inner wrap">
+        <div class="feature-copy">
+          <h2 id="time-title">An hour left<br><em>looks like this.</em></h2>
+          <p>Battery Time estimates how long your Mac can keep going. Plug in and it shows the time to full. Pick your warning time and the menu bar timer pulses, then stays red. With Reduce Motion on, it turns red immediately.</p>
+        </div>
+        <figure class="alert">
+          <img src="media/alert-menu.png" width="176" height="60" alt="Menu bar with the timer and 1 hour in red, followed by 28 percent in white.">
+          <figcaption>Low-time warning set to 60 minutes</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="films" class="films wrap" aria-labelledby="film-title">
+      <h2 id="film-title">See it <em>in action.</em></h2>
+      <div class="screenings">
+        <figure>
+          <video controls playsinline preload="none" poster="media/spot-cover.jpg" aria-label="Play the 25-second campaign film Who gets the outlet?">
+            <source src="media/film.mp4" type="video/mp4">
+            <a href="media/film.mp4">Watch the campaign film</a>
+          </video>
+          <figcaption><div><span class="runtime">25 seconds</span><h3>Who gets the outlet?</h3></div><div class="film-links"><a href="media/vertical.mp4">Portrait film</a><a href="media/poster.jpg" download="Who Gets the Outlet.jpg">Get the poster</a></div></figcaption>
+          <details><summary>Read the film</summary><p>Two Macs have 28% left on a train with 90 minutes to go. The window seat’s menu bar reads 1 hour 1 minute. The aisle seat’s reads 2 hours 15 minutes. Give the outlet to the window seat. A minute later its timer pulses and turns red. Battery Time averaged 0.32 mW of attributed CPU power and about 14 MB of memory in the five-second test below.</p></details>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="media/demo-cover.jpg" aria-label="Play the 59-second Battery Time feature demo">
+            <source src="media/demo.mp4" type="video/mp4">
+            <a href="media/demo.mp4">Watch the feature demo</a>
+          </video>
+          <figcaption><div><span class="runtime">59 seconds</span><h3>A tour of Battery Time</h3></div></figcaption>
+          <details><summary>Read the feature tour</summary><p>See the time left on battery and the time to a full charge. Choose an analog timer, digital time, or both. Add battery percentage, power and the refresh interval to the menu bar. Choose whole or decimal numbers. At the 60-minute warning, the timer pulses and settles red.</p><p>The small desktop widget shows the analog timer. Medium shows digital time. Large adds power and stored energy when available. You can also add a Control Center control, hide the settings window and start Battery Time at login. Readings stay on your Mac.</p></details>
+        </figure>
+      </div>
+    </section>
+    <section class="footprint" aria-labelledby="cost">
+      <div class="footprint-inner wrap">
+        <div>
+          <h2 id="cost">What it takes<br><em>to keep time.</em></h2>
+          <p>Measured on an M4 Max Mac Studio across three 100-second tests. Only the menu bar was active, refreshing every five seconds with replayed M4 Max MacBook readings.</p>
+        </div>
+        <dl>
+          <div><dt>Average CPU power attributed to Battery Time</dt><dd>0.32 <span>mW</span></dd></div>
+          <div><dt>Approximate app memory footprint</dt><dd>14 <span>MB</span></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="closing"><div class="product"><img src="media/icon.png" width="60" height="60" alt=""><div><h2>Battery Time</h2><p>For Mac notebooks with a built-in battery.<br>Requires macOS 26 or later.</p></div></div><div class="price"><strong>99¢</strong><span>Planned U.S. launch price<br>One-time purchase</span></div></div>
+    <nav class="legal" aria-label="Support and privacy"><a href="../">App support</a><a href="../privacy.html">Privacy</a></nav>
+  </footer>
+</body>
+</html>
